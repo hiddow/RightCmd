@@ -315,5 +315,6 @@ final class AppController: ObservableObject {
             config: config,
             ownBundleIdentifier: ownBundleIdentifier
         )
+        hudController.refreshLayoutIfVisible()
     }
 }
